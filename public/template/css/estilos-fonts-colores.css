@@ -1,0 +1,18 @@
+@font-face {
+	font-family: 'tipografia1';
+	src: url('../fonts/bradley_hand_itc_tt_bold.TTF') format('truetype');
+	font-style: normal;
+	font-weight: normal;
+}
+@font-face {
+	font-family: 'tipografia2';
+	src: url('../fonts/Montserrat-Bold.TTF') format('truetype');
+	font-style: normal;
+	font-weight: normal;
+}
+@font-face {
+	font-family: 'tipografia3';
+	src: url('../fonts/Montserrat-Regular.TTF') format('truetype');
+	font-style: normal;
+	font-weight: normal;
+}

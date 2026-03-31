@@ -1,0 +1,1118 @@
+  #formulario_horario{height: 100%;}
+
+  label{margin: 0 !important;}
+
+  .label-notifi{
+    font-size: 18px !important;
+    color: #fff !important;
+    font-family: tipografia2;
+  }
+
+  .col-md-11{ margin: 0 auto;}
+
+  .form-control{
+    height: calc(1.3em + 1.3rem + 10px) !important;
+    font-size: 15px;
+    padding: 0.5rem 1.25rem;
+    text-align:center;
+  }
+
+  .botones{
+    height: 81% !important;
+    overflow:auto;
+    width: 100%;
+    text-align: center;
+    margin: 20px auto 5px;
+  }
+
+  .right{float:right;}
+
+  .left{float:left;}
+
+  .btn {
+    margin: calc(3em + 3rem + 10%) 25px 0 !important; 
+    padding: 0.4375rem 2.50rem !important;
+  }
+
+  .btn-accept{
+    background:#2763f6;
+    color: #fff;
+  }
+
+  .btn-accept:hover{
+    background:#7f95ca;
+    color: #2763f6;
+  }
+
+  .btn-cancel{
+    background:#7f838d;
+    color: #fff;
+  }
+
+  .btn-cancel:hover{
+    background: #cdcfd4;
+    color: #454845;
+  }
+
+  .swal2-header{
+    height: 16% !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 12% 5%;
+    text-align:center;
+  }
+
+  .color-notifi{
+    background: #232323 !important;
+    padding: 12% 5% !important;
+  }
+
+  .swal2-popup .swal2-styled.swal2-confirm {
+    border: 0;
+    border-radius: 0.25em;
+    background: initial;
+    background-color: #575857;
+    color: #fff;
+    font-size: 14px;
+  }
+
+  .swal2-popup {
+    padding: 0 !important; 
+  }
+
+  .swal2-popup .swal2-actions {
+    align-items: center;
+    justify-content: center;
+    margin: 0 !important; 
+    padding: 15px 0 !important; 
+  }
+
+  .swal2-modal .swal2-title {
+    color: #fff !important;
+    font-size: 30px !important;
+  }
+
+  .swal2-popup {width: 24em;}
+
+  #swal2-content{
+    padding: 20px !important;
+    color: #000 !important;
+  }
+
+  .modal-dialog {
+    max-width: 100% !important;
+    height: 100vh !important;
+    margin: 0 0 0 auto !important;
+  }
+
+  .modal-content {
+    height: 100% !important;
+    width: 20% !important;
+    margin: 0 0 0 auto  !important;
+  }
+
+  .modal.fade .modal-dialog {
+    transition: -webkit-transform 0.6s ease-out !important;
+    transition: transform 0.6s ease-out !important;
+    -webkit-transform: translate(10px,0px) !important;
+    transform: translate(10px,0px) !important;
+  }
+
+  .modal-content{background: #3d3d3d !important;}
+
+  .contenedor-titulo{
+    width: 90% !important;
+    padding: 25px 0 !important;
+  }
+  
+  .form-form .form-container {
+    align-items: center;
+    display: flex;
+    flex-grow: 1;
+    width: 100%;
+    min-height: 100%;
+  }
+
+  .titu1,.titu3{
+    font-size: 30px !important;
+    margin-top: 10px;
+    font-weight: bolder !important;
+    color:#383838 !important;
+    display:inline-block;
+  }
+  
+  .titu3{color:#f38804 !important;}
+
+  .titu2{color:#aeaeae !important;}
+
+  .color{
+    color:#fff !important;
+    font-size:13px !important;
+  }
+
+  .btn-primary {
+    width: 50% !important;
+    color: #fff !important;
+    background-color: #f08900 !important;
+    border-color: #f08900 !important;
+    box-shadow: 0 10px 20px -10px #f08900 !important;
+  }
+
+  .form-container{
+    display:flex;
+    height: 95% !important;
+  }
+
+  .flex-direccion{
+    flex-direction: column !important;
+  }
+
+  .form-content{
+    background: #fff0 !important;
+    border: 0px solid #46548b69 !important;
+    box-shadow: none !important;
+    text-align: left !important;
+  }
+
+  .maxhei{
+    min-height: 70% !important;
+  }
+
+  .img1{
+    width: 90px !important;
+    height: 90px !important;
+    text-align: center;
+    box-shadow: 0 0 0 0;
+  }
+
+  .imgprin2{
+    width: 100% !important;
+    height: 100% !important;
+  }
+
+  .imgprin3{
+    width: 25px !important;
+    height: 25px !important;
+    float: right;
+    margin: 30px 0px 25px auto !important;
+  }
+
+  .field-wrapper{
+    text-align: center;
+  }
+
+  .signup-link {
+    text-align:right !important;
+    margin-top:10px !important;
+    font-style: italic  !important;
+  }
+
+  .signup-link a,.texto{
+    color: #ccc !important;
+    border-bottom:none !important;
+  }
+
+  .form{margin-top:-10px !important;}
+
+  .field-wrapper.input{padding:0px !important;}
+
+  .field-wrapper svg.feather-user, .field-wrapper svg.feather-lock {top: 41px !important;}
+
+  input[type="checkbox"]:checked + label:after {
+    content: "";
+    width: 12px;
+    height: 6px;
+    border: 4px solid #ccc;
+    float: left;
+    margin-left: -1.75em;
+    border-right: 0;
+    border-top: 0;
+    margin-top: 0.4em;
+    transform: rotate(-55deg);
+  }
+
+  input[type="checkbox"] + label:before {
+    content: "";
+    width: 18px;
+    height: 18px;
+    float: left;
+    margin: 0em 0.5em 0 0;
+    border: 2px solid #ccc;
+    background: #fff;
+  }
+
+  input[type="checkbox"]:checked + label:before {border-color: #ccc;}
+
+  input[type="checkbox"] {display: none;}
+
+  .negrita{font-weight:bold;}
+
+  .div-cuadros{
+    width: 90% !important;
+    display: grid;
+    margin: 20px auto 0px;
+    grid-template-columns: repeat(9, 1fr);
+    grid-gap: 5px ;
+    grid-template-areas:
+        "ser1 ser1 ser1 ser2 ser2 ser2 ser3 ser3 ser3";
+  }
+
+  .max2{height: 83vh !important;}
+
+  body.swal2-height-auto{height: 100vh !important;}
+
+  .form-form{width: 77% !important;}
+
+  .responsive,.responsive1,.responsive3,.responsive4{display:none;}
+
+  .responsive2{
+    width: 23% !important;
+    margin: 0 0 !important;
+  }
+
+  .cambiodiv{
+    max-width: 100% !important;
+    min-height: 0px !important;
+  }
+
+  .cuadro{
+    width: 95%;
+    border-radius: 10px;
+    height: 180px;
+    margin: auto;
+    box-shadow: 2px 1px 12px 0px #9e9898;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas:
+    "texto imagen";
+  }
+
+  .titulo-cuadro{
+    grid-area: texto;
+    margin: auto;
+    display: block;
+  }
+
+  .titulo-texto{
+    font-size: 20px;
+    font-weight: bold;
+    color: #000;
+    line-height: 20px;
+  }
+
+  .titulo-texto-secundario{
+    font-size: 14px;
+    color: #8f8e8e;
+    line-height: 15px;
+  }
+
+  .img-cuadro{
+    grid-area: imagen;
+    margin: auto;
+    display: block;
+  }
+
+  .div-cuadros-secundarios-vacios{
+    justify-content: center;
+    align-items: center;
+    width: 90% !important;
+    /*display: grid;*/
+    display: flex;
+    height: 250px;
+    margin: 100px auto 0px;
+    padding: 0 15px;
+    background: #f5f5f5;
+    border-radius: 10px;
+    font-size: 17px;
+
+  }
+
+  .div-cuadros-secundarios{
+    width: 90% !important;
+    /*display: grid;*/
+    display: flex;
+    max-width: 90%;
+    height: 250px;
+    margin: 100px auto 0px;
+    padding: 0 15px;
+    background: #f5f5f5;
+    border-radius: 10px;
+    overflow-x: scroll;
+    scroll-behavior: smooth;
+    cursor: grab;
+  }
+
+  .cuadro-secundarios{
+    flex: 0 0 250px; 
+    /*width: 200px ;*/
+    margin: auto 10px;
+    background: #fff;
+    border-radius: 10px;
+    height: 120px;
+    box-shadow: 2px 1px 12px 0px #9e9898;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    grid-template-areas:
+    "text-cuadro-sec"
+    "text-cuadro-sec2"
+    "text-cuadro-sec3";
+  }
+
+  .texto-cuadro-secundarios{
+    grid-area:text-cuadro-sec ;
+    margin: 0px 0 0 auto ;
+  }
+
+  .texto-cuadro-secundarios2{
+    grid-area:text-cuadro-sec2;
+    width: 35px;
+    height: 35px;
+    margin-top: -20px;
+    margin-bottom: 10px;
+  }
+
+  .texto-cuadro-secundarios3{
+    grid-area:text-cuadro-sec3 ;
+  }
+
+  #cambioresponsive{
+    display: block !important;
+  }
+
+  .alt-menu{
+    height: 87% !important;
+  }
+
+  #content{
+    margin-top: 100px !important;
+  }
+
+  .navbar{
+    margin: 0px !important;
+  }
+
+  .w100{
+    width: 100%;
+    display: flex;
+  }
+
+  .grupo{
+    width: 50%;
+    height: 105px;
+  }
+
+  .btn_modal {
+    background:#5b5b5b29 !important;
+  }
+
+  .labelnombre{
+    font-size: 25px;
+    font-family: tipografia2;
+  }
+
+  .btn-editar-perfil{
+    font-size: 15px;
+    font-family: tipografia2;
+    color: #f08900 !important;
+  }
+
+  .imgprin5{
+    width: 40px !important;
+    height: 40px!important;
+    float: right;
+    margin: 33px 20px !important;
+  }
+
+  .col-md-7{    
+    max-width: 80% !important;
+    text-align: left;
+    margin-bottom: calc(2rem + 10%) !important;
+  }
+
+  .srespon{
+    display: block;
+  }
+
+  .servicio1{grid-area:ser1;}
+  .servicio2{grid-area:ser2;}
+  .servicio3{grid-area:ser3;}
+  .servicio4{grid-area:ser4;}
+  .servicio5{grid-area:ser5;}
+
+  .div-cuadros-terciarios{
+    width: 95%;
+    height: auto;
+    margin: 0px auto;
+    padding: 15px 15px ;
+    background: #f5f5f5;
+    border-radius: 10px;
+    text-align: center;
+  }
+
+
+  .div-cuadros-terciarios-cuerpo{
+    width: 96%;
+    height: auto;
+    margin: 0 -17px 0px 0;
+    padding: 0px 15px ;
+    background: #f5f5f5;
+    border-radius: 0 0 10px 10px;
+    text-align: center;
+  }
+
+  .div-cuadros-terciarios-cabecera{
+    width: 95%;
+    height: auto;
+    margin: 0px auto;
+    padding: 15px 15px ;
+    background: #f5f5f5;
+    border-radius: 10px 10px 0 0;
+    text-align: center;
+  }
+
+  .scroll{
+    overflow-x: hidden;
+    overflow-y: scroll;
+  }
+
+  .cuadro-terciarios{
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0px 2px 0px 0px #9e9898;
+    padding: 10px;
+    display: flex;
+    flex-flow: row wrap;
+    align-content: center;
+    width: 45%; 
+    height: 70px; 
+    margin-bottom: 40px;
+  }
+
+  .titulo-texto-terciario{
+    display: flex;
+    align-content: left;
+    font-size: 15px;
+    font-weight: bold;
+  }
+
+  .titulo-texto-terciario-alumnos{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    font-size: 15px;
+  }
+
+  .texto-cuadro-terciario-img{
+    width: 40px;
+    height: 40px;
+    padding: 2px;
+  }
+
+  .texto-cuadro-terciario{
+    width: auto;
+    padding: 2px;
+    display: flex ;
+    font-size: 16px !important;
+    flex-flow: row wrap;
+    align-content: center;
+    margin-bottom: 0 !important;
+  }
+
+  .texto-cuadro-terciario-limitado{
+    width: 300px;
+    padding: 2px;
+    display: flex ;
+    font-size: 16px !important;
+    flex-flow: row wrap;
+    align-content: center;
+    margin-left: 10px ;
+    margin-bottom: 0 !important;
+  }
+
+  .cuadro-informativo-nota{
+    width: 40px;
+    height: 35px;
+    border-radius: 5px;
+    margin: 0 2px;
+    text-align: center !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .cuadro-informativo-nota-agregar{
+    width: 50px;
+    height: 35px;
+    border-radius: 5px;
+    text-align: center !important;
+  }
+
+  .nota{
+    width:100%;
+    text-align: center;
+    background-color: transparent;
+    border: none;
+    height: 35px;
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+  }
+
+  .cuadro-informativo-correcto{
+    width: 60px;
+    height: 35px;
+    background: #01ff01 solid 1px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+  }
+
+  .cuadro-informativo{
+    width: 60px;
+    height: 35px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    border-color: #ff0101;
+  }
+
+  .cuadro-informativo-inferior{
+    width: 60px;
+    height: 20px;
+    border: #ff0000 solid 1px;
+    background-color: #ff0000;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+  }
+
+  .cuadro-informativo-inferior-correcto{
+    width: 60px;
+    height: 20px;
+    border: #01ff01 solid 1px;
+    background-color: #01ff01;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+  }
+
+  .cuadro-informativo-alumno{
+    width: 70px;
+    height: 35px;
+    border: #c6dfec solid 1px !important;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+  }
+
+  .cuadro-informativo-alumno-grupo{
+    width: 70px;
+    border-radius: 5px;
+  }
+
+  .cuadro-informativo-inferior-alumno{
+    width: 70px;
+    height: 10px;
+    border: #c6dfec solid 1px;
+    background-color: #c6dfec;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+  }
+
+  .cuadro-informativo-alumno-correcto{
+    width: 70px;
+    height: 35px;
+    border: #90c4b4 solid 1px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+  }
+
+  .cuadro-informativo-inferior-alumno-correcto{
+    width: 70px;
+    height: 10px;
+    border: #90c4b4 solid 1px;
+    background-color: #90c4b4;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+  }
+
+  .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+
+  .columna {
+    width: 90%;
+    display: flex;
+    flex-flow: wrap;
+    margin: 20px auto 0;
+    justify-content: space-between;
+    overflow-y: scroll;
+    scroll-behavior: smooth;
+    cursor: grab;
+  }
+  
+  .fila-tabla{
+    width: 100%;
+    padding: 3px 0;
+  }
+
+  .div-cuadros-terciarios-height{
+    height:450px;
+  }
+
+  .div-cuadros-terciarios-height-mis-alumnos{
+    height:585px;
+  }
+
+  .div-botones-acciones{
+    width: 95%;
+    margin: 10px auto 0px;
+  }
+
+  .botones-left{
+    text-align: left;
+  }
+  .botones-right{
+    text-align: right;
+  }
+
+  .evaluaciones-back{ 
+    line-height: 25px !important; 
+    display:inline-block !important; 
+    font-size: 15px !important;  
+    border-radius: 7px; 
+    background-color: #f5f5f5; 
+    width: auto; 
+    text-align: center; 
+    height: 25px;
+    cursor: pointer !important;
+    font-weight: 600;
+    margin-left: 15px;
+  }
+
+  .foto-alumnos{
+    width: 60px;
+    text-align: center;
+  }
+
+  .ajuste{
+    width: 10% !important;
+    margin-right: 5px;
+    margin-left: auto;
+  }
+
+  .ajuste-unidad{
+    width:5% !important;
+  }
+
+  .ajuste-logro{
+    width:65% !important;
+  }
+
+  .imgprin{
+    width: 70px !important;
+    height: 70px !important;
+    margin: 25px 25px !important;
+  }
+
+  .imgprin2{
+    margin-top: -1px;
+    width: 100% !important;
+    height: 100% !important;
+  }
+
+  .border-nav{
+    border-bottom: 1px solid #e0e6ed;
+    box-shadow: 0 0px 10px rgba(22, 28, 45, 0.15);
+  }
+
+  .padding-cant-alum{
+    padding-left: 20px;
+  }
+
+  .label-alumno{
+    font-size: 28px; 
+    color: white;
+    font-weight: bold; 
+    text-align: center;
+  }
+
+  @media (max-width: 1600px){
+    .columna {
+      width: 85%;
+    }
+
+    .col-md-7{    
+      max-width: 100% !important;
+    }
+
+    .alt-menu{
+      height: 86% !important;
+    }
+
+    #content{
+      margin-top: 100px !important;
+    }
+
+    .max2{
+      height: 74vh !important;
+    }
+
+    .div-cuadros-secundarios{
+        margin: 25px auto 0px;
+    }
+
+    .imgprin2{
+      margin-top:0px;
+      width: 100% !important;
+      height: 105% !important;
+    }
+
+    .maxhei {
+        min-height: 90% !important;
+    }
+
+    .form-container {
+      height: 90% !important;
+    }
+
+    .div-cuadros-terciarios-height{
+      height:320px !important;
+    }
+
+    .div-cuadros-terciarios-height-mis-alumnos{
+      height:360px;
+    }
+
+    .div-cuadros-terciarios-cuerpo{
+      margin: 0 -9px 0px 0;
+    }
+
+    .ajuste{
+      width:32% !important;
+    }
+
+    .ajuste-unidad{
+      width:5% !important;
+    }
+
+    .ajuste-logro{
+      width:62% !important;
+    }
+  }
+
+  @media (min-width: 1200px){
+    .navbar .sidebarCollapse{
+      display: block !important;
+    }
+  }
+
+  @media (max-width: 800px){
+    .oculto{
+      display:none;
+    }
+    .srespon{
+      display: block;
+    }
+  }
+
+  @media (max-width: 500px){
+    .modal-content{
+      width: 75% !important;
+    }
+
+    .evaluaciones-back{ 
+      line-height: 22px !important; 
+      font-size: 11px !important;  
+      height: 23px;
+      margin-left: 10px;
+    }
+
+    .cuadro-informativo-nota{
+      width: 25px;
+      height: 25px;
+    }
+
+    .titulo-texto-terciario-alumnos{
+      font-size: 15px;
+    }
+
+    .div-segundo {
+      width: 80% !important;
+    }
+
+    .div-cuadro-2{
+      width: 20% !important;
+    }
+
+    .div-primer{
+      width: 100% !important;
+      text-align: left !important;
+    }
+    .label-curso{
+      font-size: 11px !important; 
+      width: 80% !important;  
+      color: black;
+      font-weight: 500;
+    }
+
+    .cabecera{
+      font-weight: bold;
+    }
+
+    .ajuste {
+      width: 10% !important;
+    }
+    .cuadro-terciarios{
+      width: 100%;
+    }
+    .div-cuadros-terciarios{
+      width: 100%;
+      height: 490px;
+      overflow-x: scroll;
+      scroll-behavior: smooth;
+    }
+    .sin_height{
+      height: auto !important;
+    }
+    .titulo-texto-terciario{
+      font-size: 13px;
+    }
+    .texto-cuadro-terciario-img{
+      width: 30px;
+      height: 30px;
+    }
+    .label-alumno{
+      font-size: 18px;
+    }
+
+    .cuadro-informativo-alumno-grupo{
+      width: 28px;
+    }
+    .padding-cant-alum{
+      padding-left: 0px;
+    }
+    .srespon{
+      display: none;
+    }
+    #content{
+      margin-top: 0px !important;
+      padding-top: 0 !important;
+    }
+    .label{
+      font-size: 14px !important;
+    }
+    .labelnombre{
+      font-size: 20px !important;
+      display: block;
+    }
+    .btn-editar-perfil {
+      font-size: 12px !important;
+    }
+    .responsive2{
+      display:none !important;
+    }
+    .navbar {
+      padding: 10px 0 !important;
+    }
+    .imgprin5{
+      width: 40px !important;
+      height: 40px!important;
+      float: right;
+      margin: 30px auto 30px 20px !important;
+    }
+      #cambioresponsive{
+          display:block !important;
+          background:#f08900 !important;
+      }
+      
+    .imgprin3{
+      display: none;
+    }
+    .form-form {
+      width: 100% !important;
+    }
+    .modal-dialog {
+      max-width: 90% !important;
+      height: 75% !important;
+      margin: 110px auto 0 !important
+    }
+    .modal-content{
+        width: 90% !important;
+        margin: 0 auto !important; 
+    }
+
+    .titu1,.titu3{
+      font-size: 25px !important;
+    }
+    .titu2{
+      display: none;
+    }
+    .form-content{
+      width: 100% !important;
+      margin: 0 auto !important;
+      padding: 0 !important;
+    }
+
+
+    .div-paginas{
+      display: inline-block;
+      padding-top: 10px !important;
+      text-align: start !important;
+    }
+    .max2 {
+      height: 83vh !important;
+    }
+    .responsive1,.responsive3,.responsive4{
+      display: block !important;
+    }
+    .outer{
+      display: block !important;
+      height:86% !important;
+    }
+    .form {
+      margin-top: -25px !important;
+    }
+
+    .imgprin{
+      width: 60px !important;
+      height: 60px !important;
+    }
+    .div-logo{
+      width: 100%;
+      background: #f08900;
+      padding: 14px 0px !important;
+      height: 110px;
+      display: flex;
+    }
+    .div-logo2{
+      direction: ltr;
+      display: flex;
+      justify-content: flex-end;
+      width: 80%;
+      margin-top: 25px;
+      height: 110px;
+      align-items: center;
+      align-self: center;
+    }
+    .imgavatar{
+      width: 30px !important;
+      height: 30px !important;
+      margin-right:5px;
+    }
+    .imgmenu{
+      width: 25px !important;
+      height: 25px !important;
+    }
+
+    .div-cuadros{
+      width: 100% !important;
+      display: grid;
+      margin: 0px auto 20px;
+      grid-template-columns: repeat(1, 1fr);
+      grid-gap: 20px !important;
+      grid-template-areas:
+          "ser1 "
+          "ser2 "
+          "ser3 ";
+    }
+    .cuadro{
+      width: 95%;
+      border-radius: 10px;
+      height: 130px;
+      margin: auto;
+      box-shadow: 2px 1px 12px 0px #9e9898;
+    }
+    .img-cuadro{
+      width: 70px !important;
+    }
+    .div-cuadros-secundarios{
+      width: 100% !important;
+      display: grid;
+      height: 800px !important;
+      margin: 10px auto 20px;
+      padding: 18px  ;
+      background: #f5f5f5;
+      /*background: #f5f5f5;*/
+      border-radius: 10px;
+      grid-template-columns: repeat(1, 1fr);
+      grid-template-rows: repeat(5, 1fr);
+      grid-gap: 20px 0;
+      grid-template-areas:
+          "ser1"
+          "ser2"
+          "ser3" 
+          "ser4" 
+          "ser5";
+    }
+    .cuadro-secundarios{
+      width: 100%;
+    }
+    /*.flotante {
+      bottom: -93% !important;
+    }*/
+    .left0{
+      padding: 0 !important;
+    }
+
+    .modal.fade .modal-dialog {
+      transition: -webkit-transform 0.8s ease-out !important;
+      transition: transform 0.8s ease-out !important;
+      -webkit-transform: translate(0px,0px) !important;
+      transform: translate(0%,0px) !important;
+    }
+
+    .col-md-7 {
+        max-width: 58.333333%;
+        text-align: center;
+        margin-bottom: calc(1rem + 5%) !important;
+    }
+
+    .btn {
+      width: 100% !important;
+      margin: calc(3em + 10%) 25px 0 !important; 
+      padding: 0.4375rem 1rem !important;
+    }
+
+    .inicio-back{
+    line-height: 25px;
+    font-size: 10px; 
+    border-radius: 7px; 
+    background-color: #f7f6f7; 
+    width: 100px; 
+    text-align: center; 
+    height: 25px; 
+    border-radius: 10px;
+    cursor: pointer !important;
+    }
+
+    .label-registro1{
+    font-size: 28px; 
+    color: white;
+    font-weight: bold; 
+    text-align: center;
+    }
+
+    .label-registro2{
+    font-size: 28px; 
+    color: white;
+    font-weight: bold;
+    }
+
+    .div-paginas{
+    display: inline-block;
+    width: 100%;
+    padding-top: 50px;
+    }
+
+    .contenedor-titulo{
+    padding: 0px 0 !important;
+    }
+
+    .nota{
+    font-size: 15px;
+    }
+
+  } 
