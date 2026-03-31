@@ -53,6 +53,16 @@ class LoginController extends Controller
         }
     }
 
+    public function modal_horario()
+    {
+        return view('login.modal_horario');
+    }
+
+    public function modal_fut()
+    {
+        return view('login.modal_fut');
+    }
+
     public function home()
     {
         return 'Ya me loguee mano '.auth()->user()->apellido_paterno;

@@ -18,6 +18,8 @@ Route::middleware('guest')->group(function () {
     Route::controller(LoginController::class)->group(function () {
         Route::get('/', 'index')->name('login');
         Route::post('iniciar_sesion', 'iniciar_sesion')->name('login.iniciar_sesion');
+        Route::get('modal_horario', 'modal_horario')->name('login.modal_horario');
+        Route::get('modal_fut', 'modal_fut')->name('login.modal_fut');
     });
 });
 

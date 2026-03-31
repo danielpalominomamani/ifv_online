@@ -71,6 +71,15 @@
     }
 </style>
 <body class="form">
+    <div id="Modal_Full" class="modal fade bd-example-modal-xl left0" data-backdrop="static" data-keyboard="false" tabindex="-1" 
+    role="dialog" aria-labelledby="myExtraLargeModalLabel" aria-hidden="true">
+        <button class="btn_modal" data-dismiss="modal"></button>       
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+            </div>
+        </div>
+    </div>
+
     <div class="form-container outer">
         <div class="form-form responsive2">
             <div class="form-form-wrap max max2">
@@ -137,15 +146,17 @@
                                     data-toggle="modal" data-target="#Modal_UpdateFull" 
                                     Modal_UpdateFull="#"></a>--}}
                                     
-                                    <a class="servicio1 img1" href="javascript:void(0);" id="modal_mostrar_horario" title="Calendarización y Pagos" 
+                                    <a class="servicio1 img1" href="javascript:void(0);" id="modal_mostrar_horario" 
+                                    title="Calendarización y Pagos" data-toggle="modal" data-target="#Modal_Full" 
+                                    Modal_Full="{{ route('login.modal_horario') }}"></a>
+
+                                    <a class="img1 servicio2" href="javascript:void(0);" title="Completar Fut" 
                                     data-toggle="modal" data-target="#Modal_Full" 
-                                    Modal_Full="#"></a>
+                                    Modal_Full="{{ route('login.modal_fut') }}"></a>
 
-                                    <a class="img1 servicio2" href="javascript:void(0);" title="Completar Fut" data-toggle="modal" 
-                                    data-target="#Modal_Full" Modal_Full="#"></a>
-
-                                    <a class="img1 servicio3" href="javascript:void(0);" title="Envío de Documentos" id="modal_envio_documento" 
-                                    data-toggle="modal" data-target="#Modal_Full" Modal_Full="#"></a>
+                                    <a class="img1 servicio3" href="javascript:void(0);" title="Envío de Documentos" 
+                                    id="modal_envio_documento" 
+                                    data-toggle="modal" data-target="#Modal_Full" Modal_Full="{{ route('') }}"></a>
 
                                     <a class="" href="javascript:void(0);" id="dniinvalidado_envio_documento" title="Editar" style="display:none" 
                                     data-toggle="modal" data-target="#Modal_UpdateFull" Modal_UpdateFull="#">
@@ -183,6 +194,13 @@
     </div>
 
     <script>
+        $(document).ready(function() {
+            $("#Modal_Full").on("show.bs.modal", function(e) {
+                var link = $(e.relatedTarget);
+                $(this).find(".modal-content").load(link.attr("Modal_Full"));
+            });
+        });
+
         function Ingresar(){
             $(document)
             .ajaxStart(function() {
